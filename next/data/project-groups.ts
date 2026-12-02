@@ -19,6 +19,7 @@ export const projectGroups: ProjectGroup[] = [
       { ref: "platform-v2-event-pipeline" },
       { ref: "platform-v2-deploy" },
       { ref: "platform-v2-monitoring" },
+      { ref: "platform-v2-batch" },
     ],
   },
   {
@@ -47,6 +48,7 @@ export const projectGroups: ProjectGroup[] = [
   {
     main: "sems",
     children: [
+      { ref: "sems-ops-2026" },
       { ref: "mobile-renewal" },
       {
         title: "레거시 유지보수·장애 대응",
