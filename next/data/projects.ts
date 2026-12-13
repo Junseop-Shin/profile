@@ -117,7 +117,6 @@ export const projects: Project[] = [
     stack: ["React 19", "TypeScript", "TailwindCSS", "Radix UI", "Rollup"],
     thumbnail: "/my-ui-lib.png",
     summary: "테마 시스템과 데이터 시각화 컴포넌트를 제공하는 npm 라이브러리. Light/Dark/Finance 3가지 테마 지원.",
-    web: "https://storybook.nuclearbomb6518.com",
     github: "https://github.com/Junseop-Shin/my-ui-lib",
     sections: [
       {
@@ -163,10 +162,8 @@ export const projects: Project[] = [
     period: "2026.03 ~",
     stack: ["Prometheus", "Grafana", "Loki", "Docker", "TimescaleDB", "Node.js"],
     thumbnail: "/devops-monitor.png",
-    ogImage: "https://monitoring.nuclearbomb6518.com",
     summary:
       "맥미니 + 배포 PC 전체 서비스를 단일 대시보드로 모니터링. 시스템 메트릭, 로그, 유저 이벤트를 Grafana에서 통합 조회.",
-    web: "https://monitoring.nuclearbomb6518.com",
     github: "https://github.com/Junseop-Shin/devops-monitor",
     sections: [
       {
@@ -190,7 +187,6 @@ export const projects: Project[] = [
     stack: ["Python", "FastAPI", "Docker", "GitHub Actions"],
     thumbnail: "/lotto-oracle.png",
     summary: "역대 로또 당첨번호 데이터를 분석해 번호를 추천하는 시스템. FastAPI 백엔드 + Docker 컨테이너화.",
-    web: "https://lotto.nuclearbomb6518.com",
     github: "https://github.com/Junseop-Shin/lotto-oracle",
     sections: [
       {
