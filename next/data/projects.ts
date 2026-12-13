@@ -160,7 +160,7 @@ export const projects: Project[] = [
     title: "DevOps Monitor",
     subtitle: "자체 서비스 통합 옵저버빌리티 플랫폼",
     period: "2026.03 ~",
-    stack: ["Prometheus", "Grafana", "Loki", "Docker", "TimescaleDB", "Node.js"],
+    stack: ["Prometheus", "Grafana", "Loki", "ClickHouse", "OpenTelemetry", "Docker", "TimescaleDB", "Node.js"],
     thumbnail: "/devops-monitor.png",
     summary:
       "맥미니 + 배포 PC 전체 서비스를 단일 대시보드로 모니터링. 시스템 메트릭, 로그, 유저 이벤트를 Grafana에서 통합 조회.",
@@ -174,6 +174,7 @@ export const projects: Project[] = [
           "AlertManager → Slack 실시간 알림 (HostDown / HighCPU / HighMemory 등)",
           "TimescaleDB Hypertable로 유저 이벤트 시계열 저장 및 분석",
           "Cloudflare Tunnel로 외부 접근, Docker Compose 단일 명령 실행",
+          "2026.12 Prometheus · Loki · AlertManager를 걷어내고 OpenTelemetry Collector + ClickHouse + Grafana로 전환",
         ],
       },
     ],
